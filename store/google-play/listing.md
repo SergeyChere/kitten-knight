@@ -16,6 +16,9 @@ Golden sparks keep the sun in the sky. Stop catching them and the sun starts to 
 ★ SWIPE TO PLAY
 Swipe left and right to change lanes, up to jump, down to slide, tap to strike with your sword.
 
+★ RUN ON WALLS
+Where the road breaks into a chasm on a bend, leap onto the canyon wall and run along it, hopping over iron spikes.
+
 ★ 8 MAGICAL LANDS
 The Bridge of Mists, Golden Dunes, Snowy Forest, Sakura Garden, Fire Mountains, Crystal Caves, Sky Path and Pumpkin Thicket.
 
@@ -33,13 +36,19 @@ Spend your fish on upgrades and chase your best score.
 
 No ads. No accounts. Plays offline. Gamepad supported.
 
+**Release notes for version 1.2 (max 500, paste into "Release notes" in Play Console):**
+<en-US>
+New: wall runs! On some bends the road breaks into a chasm - leap onto the canyon wall and run along it.
+Also: first-run tips, a second wind for 30 fish, a flag at your best distance, vibration, smoother graphics on slower phones and 5 new achievements.
+</en-US>
+
 ## Graphics (in this folder)
 - App icon: icon-512.png (512x512)
 - Feature graphic: feature-graphic-1024x500.png
 - Phone screenshots: screenshots/01-05.png (1080x1920)
 
 ## App content answers
-- **Privacy policy:** https://claude.ai/artifact/TaBrab5CXDkEvjYqxHtaFq
+- **Privacy policy:** https://sergeychere.github.io/kitten-knight/privacy.html (needs GitHub Pages turned on; the older copy https://claude.ai/artifact/TaBrab5CXDkEvjYqxHtaFq has the same text)
 - **Ads:** No ads.
 - **App access:** All functionality is available without special access.
 - **Data safety:** The app does not collect or share any user data. Data is not encrypted in transit (no data is sent). Users cannot request deletion (nothing is collected).

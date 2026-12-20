@@ -1,7 +1,7 @@
 {
   "name": "kitten-knight",
   "productName": "Kitten Knight",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Kitten Knight: Chase the Dawn - a voxel runner with a sword",
   "main": "electron/main.js",
   "author": "Sergii <che.sergii@gmail.com>",
@@ -10,6 +10,7 @@
   "private": true,
   "scripts": {
     "web": "npx serve www",
+    "build:web": "node tools/build.mjs",
     "desktop": "electron .",
     "sync": "npx cap sync",
     "android": "npx cap sync android && npx cap open android",
@@ -26,9 +27,11 @@
     "@capacitor/assets": "3.0.5",
     "@capacitor/cli": "8.5.3",
     "@capacitor/core": "8.5.3",
+    "@capacitor/haptics": "8.0.2",
     "@capacitor/ios": "8.5.3",
     "electron": "44.7.0",
-    "electron-builder": "26.15.3"
+    "electron-builder": "26.15.3",
+    "terser": "5.51.2"
   },
   "build": {
     "appId": "com.robert.kittenknight",

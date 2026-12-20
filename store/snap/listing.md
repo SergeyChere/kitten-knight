@@ -10,6 +10,7 @@ The Dusk Lord stole the dawn and hid it behind magic gates that open only while 
 
 * Catch sparks, hold the sun: golden sparks keep the sun in the sky. Stop catching them and the sun starts to set.
 * Arrow keys or gamepad: change lanes, jump, slide and strike with your sword.
+* Run on walls: where the road breaks into a chasm, leap onto the canyon wall and run along it.
 * 8 magical lands: Bridge of Mists, Golden Dunes, Snowy Forest, Sakura Garden, Fire Mountains, Crystal Caves, Sky Path and Pumpkin Thicket.
 * Dusk Guardians: dodge their attacks and strike back in sword fights at the gates.
 * Crafty foes: swooping crows, ghosts, hopping slimes, shield goblins, rolling boulders and more.

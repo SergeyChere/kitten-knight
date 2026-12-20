@@ -15,6 +15,7 @@ The Dusk Lord stole the dawn and hid it behind magic gates that open only while 
 
 • CATCH SPARKS, HOLD THE SUN — golden sparks keep the sun in the sky. Stop catching them and the sun starts to set.
 • SWIPE TO PLAY — left and right to change lanes, up to jump, down to slide, tap to strike with your sword.
+• RUN ON WALLS — where the road breaks into a chasm, leap onto the canyon wall and run along it, hopping over iron spikes.
 • 8 MAGICAL LANDS — the Bridge of Mists, Golden Dunes, Snowy Forest, Sakura Garden, Fire Mountains, Crystal Caves, Sky Path and Pumpkin Thicket.
 • DUSK GUARDIANS — dodge their attacks and strike back in sword fights at the gates.
 • CRAFTY FOES — swooping crows, ghosts, hopping slimes, shield goblins, rolling boulders and more.
@@ -24,8 +25,10 @@ The Dusk Lord stole the dawn and hid it behind magic gates that open only while 
 
 **Keywords (100):** runner,voxel,cat,kitten,knight,sword,endless,arcade,sunset,blocky,pixel,swipe,adventure,boss
 
-**Support URL:** (required — e.g. a simple page or GitHub Pages)
-**Privacy Policy URL:** (required — host store/privacy-policy.html, e.g. GitHub Pages)
+**Support URL:** https://github.com/SergeyChere/kitten-knight
+**Privacy Policy URL:** https://sergeychere.github.io/kitten-knight/privacy.html
+
+**What's New (1.2):** Wall runs! On some bends the road breaks into a chasm: leap onto the canyon wall and run along it. Plus first-run tips, a second wind for 30 fish, a flag at your best distance, vibration and 5 new achievements.
 
 **Screenshots:** store/screenshots/01–05.png (1320×2868, 6.9" iPhone)
 **App icon:** generated from resources/icon.png (1024×1024, no transparency)
