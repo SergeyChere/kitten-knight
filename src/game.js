@@ -3933,8 +3933,9 @@
       Th(70 * k + 1);
       const c = turns[k];
       if (k < 3 || !c || !c.A) continue;
-      // one chasm on the first level; later about every third bend, more likely the longer it has been since the last
-      if (Math.random() >= (level ? Math.min(0.8, 0.22 + 0.03 * level + Math.max(0, (70 * k - run.lastZ - 400) / 1000)) : run.zn ? 0 : 0.7))
+      // the first level always gets one chasm (on its first bend with room for it);
+      // later about every third bend, more likely the longer it has been since the last
+      if (Math.random() >= (level ? Math.min(0.8, 0.22 + 0.03 * level + Math.max(0, (70 * k - run.lastZ - 400) / 1000)) : run.zn ? 0 : 1))
         continue;
       const len = level >= 3 && Math.random() < 0.5 ? 30 : 20,
         g0 = Math.round((70 * k + 35 - len / 2 - ph) / SEG) * SEG + ph,
