@@ -23,6 +23,7 @@ function minCss(css) {
 let shell = read("src/index.html");
 shell = shell.replace(/<style>([\s\S]*?)<\/style>/, (_, css) => "<style>" + minCss(css) + "</style>");
 shell = shell.replace(/>\s+</g, "><").replace(/^\s+/gm, "").replace(/\n/g, "");
+shell = shell.replace(/^<!doctype html>/i, "<!DOCTYPE html>").replace(/\s*\/>/g, ">"); // void elements need no slash
 
 const game = await minify(read("src/game.js"), { compress: { passes: 2 }, mangle: true, toplevel: true });
 if (!game.code) throw new Error("terser produced no output");
