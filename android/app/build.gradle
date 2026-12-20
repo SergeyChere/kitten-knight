@@ -8,7 +8,7 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // CI passes a growing number; local builds use the value below
-        versionCode Integer.parseInt(System.getenv("ANDROID_VERSION_CODE") ?: "2")
+        versionCode Integer.parseInt(System.getenv("ANDROID_VERSION_CODE") ?: "3")
         versionName "1.2"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
